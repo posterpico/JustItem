@@ -207,7 +207,7 @@
     "status": 1,
     "with_mega_sale_session": false,
     "signature": "ba7165dd7dd835e53576a66b6eff80737c964eb8b658e13ab7e8fc109d16b4a8",
-    "tracker_info": "{\"ab_test_sign\":\"get_curated_flash_sale_items|flow_id|recall|rt_hot;get_curated_flash_sale_items|flow_id|ranker|dl_v2;get_curated_flash_sale_items|flow_id|reranker|default;get_curated_flash_sale_items|flow_id|category_ranker|default\",\"request_id\":\"b11ba3af617c4fbd34674263f528d900\"}"
+    "tracker_info": "{\"ab_test_sign\":\"get_curated_flash_sale_items|flow_id|recall|rt_hot;get_curated_flash_sale_items|flow_id|ranker|dl_v2;get_curated_flash_sale_items|flow_id|reranker|default;get_curated_flash_sale_items|flow_id|category_ranker|default\",\"request_id\":\"b11ba3af617fcde8b25a40143acd6d00\"}"
   },
   {
     "banner": "id-11134004-81ztm-mvzkfq3p5lad11",
@@ -230,7 +230,7 @@
         "catname": "All",
         "image": "id-11134005-822wt-mozbqugx3q4r99",
         "cat_label": 0,
-        "recommendation_info": "{\"ranker_info\":{\"agg_rank_score\":0.045616794}}"
+        "recommendation_info": "{\"ranker_info\":{\"agg_rank_score\":0.046165373}}"
       },
       {
         "catid": 88,
@@ -404,7 +404,7 @@
     "status": 1,
     "with_mega_sale_session": false,
     "signature": "f89ff48dee5d21da9782a3ddef70512d69a3bec31e36dfdbcb584b582a9c9b45",
-    "tracker_info": "{\"ab_test_sign\":\"get_curated_flash_sale_items|flow_id|recall|rt_hot;get_curated_flash_sale_items|flow_id|ranker|dl_v2;get_curated_flash_sale_items|flow_id|reranker|default;get_curated_flash_sale_items|flow_id|category_ranker|default\",\"request_id\":\"b11ba3af617c4fbd34674263f528d900\"}"
+    "tracker_info": "{\"ab_test_sign\":\"get_curated_flash_sale_items|flow_id|recall|rt_hot;get_curated_flash_sale_items|flow_id|ranker|dl_v2;get_curated_flash_sale_items|flow_id|reranker|default;get_curated_flash_sale_items|flow_id|category_ranker|default\",\"request_id\":\"b11ba3af617fcde8b25a40143acd6d00\"}"
   },
   {
     "banner": "id-11134004-81ztm-mvzr494koc8z85",
