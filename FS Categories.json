@@ -26,12 +26,47 @@
         "catname": "All",
         "image": "id-11134005-822wt-mozbqugx3q4r99",
         "cat_label": 0,
-        "recommendation_info": "{\"ranker_info\":{\"agg_rank_score\":0.05134888}}"
+        "recommendation_info": "{\"ranker_info\":{\"agg_rank_score\":0.051206775}}"
       },
       {
         "catid": 88,
         "catname": "Birthday Sale",
         "image": "id-11134004-81ztd-muvs4vbusav92f",
+        "cat_label": 0,
+        "recommendation_info": null
+      },
+      {
+        "catid": 67,
+        "catname": "Brand Day",
+        "image": "id-11134004-81ztc-mvvkn1477c3s8a",
+        "cat_label": 0,
+        "recommendation_info": null
+      },
+      {
+        "catid": 3,
+        "catname": "Super Fashion Day",
+        "image": "id-11134004-7ra0l-mdv746fpd2j9cf",
+        "cat_label": 0,
+        "recommendation_info": null
+      },
+      {
+        "catid": 40,
+        "catname": "IM3 Tri Mini Brand Day",
+        "image": "id-11134004-81zth-mu0hyhofgc1ve2",
+        "cat_label": 0,
+        "recommendation_info": null
+      },
+      {
+        "catid": 31,
+        "catname": "Pilih Lokal",
+        "image": "id-11134004-81ztq-mtz3o9jlcrnlc9",
+        "cat_label": 0,
+        "recommendation_info": null
+      },
+      {
+        "catid": 1,
+        "catname": "Pulsa & E-voucher",
+        "image": "5f0f86cf590b8b2a14d1216117aaa60d",
         "cat_label": 0,
         "recommendation_info": null
       },
@@ -64,16 +99,9 @@
         "recommendation_info": null
       },
       {
-        "catid": 40,
-        "catname": "IM3 Tri Mini Brand Day",
-        "image": "id-11134004-81zth-mu0hyhofgc1ve2",
-        "cat_label": 0,
-        "recommendation_info": null
-      },
-      {
-        "catid": 67,
-        "catname": "Brand Day",
-        "image": "id-11134004-81ztc-mvvkn1477c3s8a",
+        "catid": 12,
+        "catname": "Mall Monday Sale",
+        "image": "id-11134004-7r98z-luu4an2ptl478a",
         "cat_label": 0,
         "recommendation_info": null
       },
@@ -81,27 +109,6 @@
         "catid": 18,
         "catname": "Hobi & Alat Tulis",
         "image": "c0c4edec7ab5f0662c56d729aabf0bf0",
-        "cat_label": 0,
-        "recommendation_info": null
-      },
-      {
-        "catid": 31,
-        "catname": "Pilih Lokal",
-        "image": "id-11134004-81ztq-mtz3o9jlcrnlc9",
-        "cat_label": 0,
-        "recommendation_info": null
-      },
-      {
-        "catid": 1,
-        "catname": "Pulsa & E-voucher",
-        "image": "5f0f86cf590b8b2a14d1216117aaa60d",
-        "cat_label": 0,
-        "recommendation_info": null
-      },
-      {
-        "catid": 12,
-        "catname": "Mall Monday Sale",
-        "image": "id-11134004-7r98z-luu4an2ptl478a",
         "cat_label": 0,
         "recommendation_info": null
       },
@@ -120,13 +127,6 @@
         "recommendation_info": null
       },
       {
-        "catid": 21,
-        "catname": "Aksesoris",
-        "image": "28ad1a2b6a71a257b45c4e445682a75e",
-        "cat_label": 0,
-        "recommendation_info": null
-      },
-      {
         "catid": 73,
         "catname": "Dikelola Shopee",
         "image": "fe72453c171aa7f26d3fc0421324a776",
@@ -134,9 +134,9 @@
         "recommendation_info": null
       },
       {
-        "catid": 3,
-        "catname": "Super Fashion Day",
-        "image": "id-11134004-7ra0l-mdv746fpd2j9cf",
+        "catid": 21,
+        "catname": "Aksesoris",
+        "image": "28ad1a2b6a71a257b45c4e445682a75e",
         "cat_label": 0,
         "recommendation_info": null
       },
@@ -214,7 +214,7 @@
     "status": 1,
     "with_mega_sale_session": false,
     "signature": "6f5ccfa37633afed6b50e9e749e7cbb79bee8842b26c2ec856d449fe3202d28e",
-    "tracker_info": "{\"ab_test_sign\":\"get_curated_flash_sale_items|flow_id|recall|rt_hot;get_curated_flash_sale_items|flow_id|ranker|dl_v2;get_curated_flash_sale_items|flow_id|reranker|default;get_curated_flash_sale_items|flow_id|category_ranker|default\",\"request_id\":\"b11ba3af616d395afa2eb42cc0a4cd02\"}"
+    "tracker_info": "{\"ab_test_sign\":\"get_curated_flash_sale_items|flow_id|recall|rt_hot;get_curated_flash_sale_items|flow_id|ranker|dl_v2;get_curated_flash_sale_items|flow_id|reranker|default;get_curated_flash_sale_items|flow_id|category_ranker|default\",\"request_id\":\"b11ba3af6175bd2db1654a338be51e00\"}"
   },
   {
     "banner": "id-11134004-81zte-mvzj4xhihvk8ae",
@@ -253,6 +253,41 @@
         "recommendation_info": null
       },
       {
+        "catid": 67,
+        "catname": "Brand Day",
+        "image": "id-11134004-81ztc-mvvkn1477c3s8a",
+        "cat_label": 0,
+        "recommendation_info": null
+      },
+      {
+        "catid": 3,
+        "catname": "Super Fashion Day",
+        "image": "id-11134004-7ra0l-mdv746fpd2j9cf",
+        "cat_label": 0,
+        "recommendation_info": null
+      },
+      {
+        "catid": 40,
+        "catname": "IM3 Tri Mini Brand Day",
+        "image": "id-11134004-81zth-mu0hyhofgc1ve2",
+        "cat_label": 0,
+        "recommendation_info": null
+      },
+      {
+        "catid": 31,
+        "catname": "Pilih Lokal",
+        "image": "id-11134004-81ztq-mtz3o9jlcrnlc9",
+        "cat_label": 0,
+        "recommendation_info": null
+      },
+      {
+        "catid": 1,
+        "catname": "Pulsa & E-voucher",
+        "image": "5f0f86cf590b8b2a14d1216117aaa60d",
+        "cat_label": 0,
+        "recommendation_info": null
+      },
+      {
         "catid": 13,
         "catname": "Fashion Pria",
         "image": "952a6373147846d8f0d2acaad4876c7b",
@@ -281,16 +316,9 @@
         "recommendation_info": null
       },
       {
-        "catid": 40,
-        "catname": "IM3 Tri Mini Brand Day",
-        "image": "id-11134004-81zth-mu0hyhofgc1ve2",
-        "cat_label": 0,
-        "recommendation_info": null
-      },
-      {
-        "catid": 67,
-        "catname": "Brand Day",
-        "image": "id-11134004-81ztc-mvvkn1477c3s8a",
+        "catid": 12,
+        "catname": "Mall Monday Sale",
+        "image": "id-11134004-7r98z-luu4an2ptl478a",
         "cat_label": 0,
         "recommendation_info": null
       },
@@ -298,27 +326,6 @@
         "catid": 18,
         "catname": "Hobi & Alat Tulis",
         "image": "c0c4edec7ab5f0662c56d729aabf0bf0",
-        "cat_label": 0,
-        "recommendation_info": null
-      },
-      {
-        "catid": 31,
-        "catname": "Pilih Lokal",
-        "image": "id-11134004-81ztq-mtz3o9jlcrnlc9",
-        "cat_label": 0,
-        "recommendation_info": null
-      },
-      {
-        "catid": 1,
-        "catname": "Pulsa & E-voucher",
-        "image": "5f0f86cf590b8b2a14d1216117aaa60d",
-        "cat_label": 0,
-        "recommendation_info": null
-      },
-      {
-        "catid": 12,
-        "catname": "Mall Monday Sale",
-        "image": "id-11134004-7r98z-luu4an2ptl478a",
         "cat_label": 0,
         "recommendation_info": null
       },
@@ -337,13 +344,6 @@
         "recommendation_info": null
       },
       {
-        "catid": 21,
-        "catname": "Aksesoris",
-        "image": "28ad1a2b6a71a257b45c4e445682a75e",
-        "cat_label": 0,
-        "recommendation_info": null
-      },
-      {
         "catid": 73,
         "catname": "Dikelola Shopee",
         "image": "fe72453c171aa7f26d3fc0421324a776",
@@ -351,9 +351,9 @@
         "recommendation_info": null
       },
       {
-        "catid": 3,
-        "catname": "Super Fashion Day",
-        "image": "id-11134004-7ra0l-mdv746fpd2j9cf",
+        "catid": 21,
+        "catname": "Aksesoris",
+        "image": "28ad1a2b6a71a257b45c4e445682a75e",
         "cat_label": 0,
         "recommendation_info": null
       },
@@ -431,7 +431,7 @@
     "status": 1,
     "with_mega_sale_session": false,
     "signature": "8568d8fadab6be9c9eccd348738c6b2bd3a941b0a1de894f93d43c6573fe59f5",
-    "tracker_info": "{\"ab_test_sign\":\"get_curated_flash_sale_items|flow_id|recall|rt_hot;get_curated_flash_sale_items|flow_id|ranker|dl_v2;get_curated_flash_sale_items|flow_id|reranker|default;get_curated_flash_sale_items|flow_id|category_ranker|default\",\"request_id\":\"b11ba3af616d395afa2eb42cc0a4cd02\"}"
+    "tracker_info": "{\"ab_test_sign\":\"get_curated_flash_sale_items|flow_id|recall|rt_hot;get_curated_flash_sale_items|flow_id|ranker|dl_v2;get_curated_flash_sale_items|flow_id|reranker|default;get_curated_flash_sale_items|flow_id|category_ranker|default\",\"request_id\":\"b11ba3af6175bd2db1654a338be51e00\"}"
   },
   {
     "banner": "id-11134004-81ztm-mvzk3ytnml8ie1",
@@ -470,9 +470,37 @@
         "recommendation_info": null
       },
       {
+        "catid": 67,
+        "catname": "Brand Day",
+        "image": "id-11134004-81ztc-mvvkn1477c3s8a",
+        "cat_label": 0,
+        "recommendation_info": null
+      },
+      {
         "catid": 13,
         "catname": "Fashion Pria",
         "image": "952a6373147846d8f0d2acaad4876c7b",
+        "cat_label": 0,
+        "recommendation_info": null
+      },
+      {
+        "catid": 40,
+        "catname": "IM3 Tri Mini Brand Day",
+        "image": "id-11134004-81zth-mu0hyhofgc1ve2",
+        "cat_label": 0,
+        "recommendation_info": null
+      },
+      {
+        "catid": 31,
+        "catname": "Pilih Lokal",
+        "image": "id-11134004-81ztq-mtz3o9jlcrnlc9",
+        "cat_label": 0,
+        "recommendation_info": null
+      },
+      {
+        "catid": 1,
+        "catname": "Pulsa & E-voucher",
+        "image": "5f0f86cf590b8b2a14d1216117aaa60d",
         "cat_label": 0,
         "recommendation_info": null
       },
@@ -498,37 +526,9 @@
         "recommendation_info": null
       },
       {
-        "catid": 40,
-        "catname": "IM3 Tri Mini Brand Day",
-        "image": "id-11134004-81zth-mu0hyhofgc1ve2",
-        "cat_label": 0,
-        "recommendation_info": null
-      },
-      {
-        "catid": 67,
-        "catname": "Brand Day",
-        "image": "id-11134004-81ztc-mvvkn1477c3s8a",
-        "cat_label": 0,
-        "recommendation_info": null
-      },
-      {
         "catid": 18,
         "catname": "Hobi & Alat Tulis",
         "image": "c0c4edec7ab5f0662c56d729aabf0bf0",
-        "cat_label": 0,
-        "recommendation_info": null
-      },
-      {
-        "catid": 31,
-        "catname": "Pilih Lokal",
-        "image": "id-11134004-81ztq-mtz3o9jlcrnlc9",
-        "cat_label": 0,
-        "recommendation_info": null
-      },
-      {
-        "catid": 1,
-        "catname": "Pulsa & E-voucher",
-        "image": "5f0f86cf590b8b2a14d1216117aaa60d",
         "cat_label": 0,
         "recommendation_info": null
       },
