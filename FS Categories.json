@@ -26,7 +26,7 @@
         "catname": "All",
         "image": "id-11134005-822wt-mozbqugx3q4r99",
         "cat_label": 0,
-        "recommendation_info": "{\"ranker_info\":{\"agg_rank_score\":-7.017979}}"
+        "recommendation_info": "{\"ranker_info\":{\"agg_rank_score\":0.060192004}}"
       },
       {
         "catid": 88,
@@ -45,7 +45,7 @@
       {
         "catid": 35,
         "catname": "Super Brand Day",
-        "image": "id-11134004-81ztj-mw1a5utu7mkkd6",
+        "image": "id-11134004-81ztd-mw8cvyo8dp1i2b",
         "cat_label": 0,
         "recommendation_info": null
       },
@@ -214,7 +214,7 @@
     "status": 1,
     "with_mega_sale_session": false,
     "signature": "23417b29e4271bf302c2112cc2f7e5aaf2f2ff47f7ef7c015dda297dfda1f690",
-    "tracker_info": "{\"ab_test_sign\":\"get_curated_flash_sale_items|flow_id|recall|rt_hot;get_curated_flash_sale_items|flow_id|ranker|dl_v2;get_curated_flash_sale_items|flow_id|reranker|default;get_curated_flash_sale_items|flow_id|category_ranker|default\",\"request_id\":\"b11ba3af619f83eb89b8beae6cd16700\"}"
+    "tracker_info": "{\"ab_test_sign\":\"get_curated_flash_sale_items|flow_id|recall|rt_hot;get_curated_flash_sale_items|flow_id|ranker|dl_v2;get_curated_flash_sale_items|flow_id|reranker|default;get_curated_flash_sale_items|flow_id|category_ranker|default\",\"request_id\":\"b11ba3af61a3b6419f3232149431c400\"}"
   },
   {
     "banner": "id-11134004-81ztd-mw172ncdpkaqa9",
@@ -243,7 +243,7 @@
         "catname": "All",
         "image": "id-11134005-822wt-mozbqugx3q4r99",
         "cat_label": 0,
-        "recommendation_info": "{\"ranker_info\":{\"agg_rank_score\":0.03663703}}"
+        "recommendation_info": "{\"ranker_info\":{\"agg_rank_score\":0.056915693}}"
       },
       {
         "catid": 88,
@@ -262,7 +262,7 @@
       {
         "catid": 35,
         "catname": "Super Brand Day",
-        "image": "id-11134004-81ztj-mw1a5utu7mkkd6",
+        "image": "id-11134004-81ztd-mw8cvyo8dp1i2b",
         "cat_label": 0,
         "recommendation_info": null
       },
@@ -431,7 +431,7 @@
     "status": 1,
     "with_mega_sale_session": false,
     "signature": "7ee39f6327745f649794c5fc9f11d557fcc18fe6876ef4010d9d73d59e76d02b",
-    "tracker_info": "{\"ab_test_sign\":\"get_curated_flash_sale_items|flow_id|recall|rt_hot;get_curated_flash_sale_items|flow_id|ranker|dl_v2;get_curated_flash_sale_items|flow_id|reranker|default;get_curated_flash_sale_items|flow_id|category_ranker|default\",\"request_id\":\"b11ba3af619f83eb89b8beae6cd16700\"}"
+    "tracker_info": "{\"ab_test_sign\":\"get_curated_flash_sale_items|flow_id|recall|rt_hot;get_curated_flash_sale_items|flow_id|ranker|dl_v2;get_curated_flash_sale_items|flow_id|reranker|default;get_curated_flash_sale_items|flow_id|category_ranker|default\",\"request_id\":\"b11ba3af61a3b6419f3232149431c400\"}"
   },
   {
     "banner": "id-11134004-81ztn-mw1731donjsx56",
@@ -479,7 +479,7 @@
       {
         "catid": 35,
         "catname": "Super Brand Day",
-        "image": "id-11134004-81ztj-mw1a5utu7mkkd6",
+        "image": "id-11134004-81ztd-mw8cvyo8dp1i2b",
         "cat_label": 0,
         "recommendation_info": null
       },
