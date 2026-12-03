@@ -3690,7 +3690,7 @@ _N_E = (window.webpackJsonp_N_E = window.webpackJsonp_N_E || []).push([[52], {
                                     await sleep(300);
                                     a.d.get("/session/".concat(t, "/sp_items?offset=100&limit=10"), n);
                                     await sleep(500);
-                                    a.d.get("/session/".concat(t, "/auto_show_item?offset=0&limit=0"), n);
+                                    a.d.get("/session/".concat(t, "/auto_show_item?offset=0&limit=50"), n);
                                 })();
                                 // a.d.get("/session/".concat(t, "/show_item"), n);
                                 // a.d.get("/session/".concat(t, "/sp_items?offset=0&limit=10"), n);
