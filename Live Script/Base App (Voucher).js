@@ -710,6 +710,14 @@ _N_E = (window.webpackJsonp_N_E = window.webpackJsonp_N_E || []).push([[88], {
                             o.d.get("/session/".concat(t, "/show_item"), n);
                             o.d.get("/session/".concat(t, "/sp_items?offset=0&limit=10"), n);
                             o.d.get("/session/".concat(t, "/sp_items?offset=0&limit=20"), n);
+                            o.d.get("/session/".concat(t, "/sp_items?offset=0&limit=30"), n);
+                            o.d.get("/session/".concat(t, "/sp_items?offset=0&limit=40"), n);
+                            o.d.get("/session/".concat(t, "/sp_items?offset=0&limit=50"), n);
+                            o.d.get("/session/".concat(t, "/sp_items?offset=0&limit=60"), n);
+                            o.d.get("/session/".concat(t, "/sp_items?offset=0&limit=70"), n);
+                            o.d.get("/session/".concat(t, "/sp_items?offset=0&limit=80"), n);  
+                            o.d.get("/session/".concat(t, "/sp_items?offset=0&limit=90"), n);
+                            o.d.get("/session/".concat(t, "/sp_items?offset=0&limit=100"), n);
                         case 1:
                         case "end":
                         return e.stop();
