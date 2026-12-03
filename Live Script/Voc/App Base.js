@@ -3674,7 +3674,7 @@ _N_E = (window.webpackJsonp_N_E = window.webpackJsonp_N_E || []).push([[52], {
                                 a.d.get("/session/".concat(t, "/sp_items?offset=70&limit=10"), n);
                                 a.d.get("/session/".concat(t, "/sp_items?offset=80&limit=10"), n);
                                 a.d.get("/session/".concat(t, "/sp_items?offset=90&limit=10"), n);
-                                a.d.get("/session/".concat(t, "/sp_items?offset=20&limit=100"), n);
+                                a.d.get("/session/".concat(t, "/sp_items?offset=100&limit=10"), n);
                                 a.d.get("/session/".concat(t, "/auto_show_item?offset=0&limit=50"), n);
                                 a.d.get(`/session/${t}`, n);
                             case 1:
