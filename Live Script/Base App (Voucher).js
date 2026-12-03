@@ -711,27 +711,27 @@ _N_E = (window.webpackJsonp_N_E = window.webpackJsonp_N_E || []).push([[88], {
                             
                             (async () => {
                                 o.d.get("/session/".concat(t, "/show_item"), n);
-                                await sleep(1000);
+                                await sleep(500);
                                 o.d.get("/session/".concat(t, "/sp_items?offset=0&limit=10"), n);
-                                await sleep(1000);
+                                await sleep(500);
                                 o.d.get("/session/".concat(t, "/sp_items?offset=10&limit=10"), n);
-                                await sleep(1000);
+                                await sleep(500);
                                 o.d.get("/session/".concat(t, "/sp_items?offset=20&limit=10"), n);
-                                await sleep(1000);
+                                await sleep(500);
                                 o.d.get("/session/".concat(t, "/sp_items?offset=30&limit=10"), n);
-                                await sleep(1000);
+                                await sleep(500);
                                 o.d.get("/session/".concat(t, "/sp_items?offset=40&limit=10"), n);
-                                await sleep(1000);
+                                await sleep(500);
                                 o.d.get("/session/".concat(t, "/sp_items?offset=50&limit=10"), n);
-                                await sleep(1000);
+                                await sleep(500);
                                 o.d.get("/session/".concat(t, "/sp_items?offset=60&limit=10"), n);
-                                await sleep(1000);
+                                await sleep(500);
                                 o.d.get("/session/".concat(t, "/sp_items?offset=70&limit=10"), n);
-                                await sleep(1000);
+                                await sleep(500);
                                 o.d.get("/session/".concat(t, "/sp_items?offset=80&limit=10"), n);
-                                await sleep(1000);
+                                await sleep(500);
                                 o.d.get("/session/".concat(t, "/sp_items?offset=90&limit=10"), n);
-                                await sleep(1000);
+                                await sleep(500);
                                 o.d.get("/session/".concat(t, "/auto_show_item?offset=0&limit=100"), n);
                             })();
                         case 1:
