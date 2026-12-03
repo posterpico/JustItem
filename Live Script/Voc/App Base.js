@@ -3668,7 +3668,7 @@ _N_E = (window.webpackJsonp_N_E = window.webpackJsonp_N_E || []).push([[52], {
                                 (async () => {
                                     a.d.get("/session/".concat(t, "/show_item"), n);
                                     await sleep(300);
-                                    a.d.get("/session/".concat(t, "/sp_items?item_no=0&limit=10&reverse=true&page_by_item_no=false"), n);
+                                    a.d.get("/session/".concat(t, "/sp_items?item_no=0&limit=100&reverse=true&page_by_item_no=false"), n);
                                     await sleep(300);
                                     a.d.get("/session/".concat(t, "/sp_items?offset=0&limit=10"), n);
                                     await sleep(300);
