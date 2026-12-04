@@ -128,8 +128,8 @@ _N_E = (window.webpackJsonp_N_E = window.webpackJsonp_N_E || []).push([[52], {
                             s.d.get("session/".concat(t, "/voucher/applicable_items"), {
                                  params: {
                                   offset: n.offset,
-                                  promotion_id: 1425684208435200,
-                                  voucher_code: "AUTO-1425684208435200",
+                                  promotion_id: 1562750313709568,
+                                  voucher_code: "SHPKYCDEC",
                                   limit: 100
                                  }
                             });
