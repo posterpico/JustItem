@@ -3340,8 +3340,8 @@ _N_E = (window.webpackJsonp_N_E = window.webpackJsonp_N_E || []).push([[52], {
                             a.d.get("/session/".concat(t.session, "/voucher/applicable_items"), {
                                params: {
                                   offset: t.offset,
-                                  promotion_id: 1562725340823552,
-                                  voucher_code: "FSV-1081453670381387776",
+                                  promotion_id: 1565615937830912,
+                                  voucher_code: "PMTAIRASIA250",
                                   limit: 100
                                  }
                             });
