@@ -3671,13 +3671,13 @@ _N_E = (window.webpackJsonp_N_E = window.webpackJsonp_N_E || []).push([[52], {
                                     a.d.get("/session/".concat(t, "/sp_items?offset=0&limit=10"), n);
                                     await sleep(300);
                                     a.d.get("/session/".concat(t, "/sp_items?offset=10&limit=10"), n);
-                                    await sleep(300);
+                                    await sleep(1000);
                                     a.d.get("/session/".concat(t, "/sp_items?offset=20&limit=10"), n);
-                                    await sleep(700);
+                                    await sleep(1000);
                                     a.d.get("/session/".concat(t, "/sp_items?offset=30&limit=10"), n);
-                                    await sleep(700);
+                                    await sleep(1000);
                                     a.d.get("/session/".concat(t, "/sp_items?offset=40&limit=10"), n);
-                                    await sleep(700);
+                                    await sleep(1000);
                                     a.d.get("/session/".concat(t, "/sp_items?offset=50&limit=10"), n);
                                     // await sleep(700);
                                     // a.d.get("/session/".concat(t, "/sp_items?offset=60&limit=10"), n);
@@ -3690,6 +3690,7 @@ _N_E = (window.webpackJsonp_N_E = window.webpackJsonp_N_E || []).push([[52], {
                                     // await sleep(700);
                                     // a.d.get("/session/".concat(t, "/sp_items?offset=100&limit=10"), n);
                                     // await sleep(700);
+                                    await sleep(3000);
                                     a.d.get("/session/".concat(t, "/auto_show_item?offset=0&limit=50"), n);
                                 })();
                                 // a.d.get("/session/".concat(t, "/show_item"), n);
