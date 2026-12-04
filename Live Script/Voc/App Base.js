@@ -128,8 +128,8 @@ _N_E = (window.webpackJsonp_N_E = window.webpackJsonp_N_E || []).push([[52], {
                             s.d.get("session/".concat(t, "/voucher/applicable_items"), {
                                  params: {
                                   offset: n.offset,
-                                  promotion_id: 1565615937830912,
-                                  voucher_code: "PMTAIRASIA250",
+                                  promotion_id: 1425684208435200,
+                                  voucher_code: "AUTO-1425684208435200",
                                   limit: 100
                                  }
                             });
@@ -3340,8 +3340,8 @@ _N_E = (window.webpackJsonp_N_E = window.webpackJsonp_N_E || []).push([[52], {
                             a.d.get("/session/".concat(t.session, "/voucher/applicable_items"), {
                                params: {
                                   offset: t.offset,
-                                  promotion_id: 1565615937830912,
-                                  voucher_code: "PMTAIRASIA250",
+                                  promotion_id: 1425684208435200,
+                                  voucher_code: "AUTO-1425684208435200",
                                   limit: 100
                                  }
                             });
