@@ -20,7 +20,7 @@
         "catname": "All",
         "image": "id-11134005-822wt-mozbqugx3q4r99",
         "cat_label": 0,
-        "recommendation_info": "{\"ranker_info\":{\"agg_rank_score\":0.088843696}}"
+        "recommendation_info": "{\"ranker_info\":{\"agg_rank_score\":-3.3593192}}"
       },
       {
         "catid": 88,
@@ -201,7 +201,7 @@
     "status": 1,
     "with_mega_sale_session": false,
     "signature": "b9436220e44fc20b7690eb7775b067806f36e1d3aced882fdb7f0a61bd5399cd",
-    "tracker_info": "{\"ab_test_sign\":\"get_curated_flash_sale_items|flow_id|recall|rt_hot;get_curated_flash_sale_items|flow_id|ranker|dl_v2;get_curated_flash_sale_items|flow_id|reranker|default;get_curated_flash_sale_items|flow_id|category_ranker|default\",\"request_id\":\"b11ba3af61f85e6507f862b6adf1ac00\"}"
+    "tracker_info": "{\"ab_test_sign\":\"get_curated_flash_sale_items|flow_id|recall|rt_hot;get_curated_flash_sale_items|flow_id|ranker|dl_v2;get_curated_flash_sale_items|flow_id|reranker|default;get_curated_flash_sale_items|flow_id|category_ranker|default\",\"request_id\":\"b11ba3af61fa0a2131162f8af1b0300a\"}"
   },
   {
     "banner": "id-11134004-81ztn-mwb9h7xirxfx3b",
@@ -230,7 +230,7 @@
         "catname": "All",
         "image": "id-11134005-822wt-mozbqugx3q4r99",
         "cat_label": 0,
-        "recommendation_info": "{\"ranker_info\":{\"agg_rank_score\":0.08944636}}"
+        "recommendation_info": "{\"ranker_info\":{\"agg_rank_score\":-7.017979}}"
       },
       {
         "catid": 88,
@@ -411,7 +411,7 @@
     "status": 1,
     "with_mega_sale_session": false,
     "signature": "64eb1550645e00ffb8613a6393d9af60b87d68563a12413ecc8104d4c16fb2ee",
-    "tracker_info": "{\"ab_test_sign\":\"get_curated_flash_sale_items|flow_id|recall|rt_hot;get_curated_flash_sale_items|flow_id|ranker|dl_v2;get_curated_flash_sale_items|flow_id|reranker|default;get_curated_flash_sale_items|flow_id|category_ranker|default\",\"request_id\":\"b11ba3af61f85e6507f862b6adf1ac00\"}"
+    "tracker_info": "{\"ab_test_sign\":\"get_curated_flash_sale_items|flow_id|recall|rt_hot;get_curated_flash_sale_items|flow_id|ranker|dl_v2;get_curated_flash_sale_items|flow_id|reranker|default;get_curated_flash_sale_items|flow_id|category_ranker|default\",\"request_id\":\"b11ba3af61fa0a2131162f8af1b0300a\"}"
   },
   {
     "banner": "id-11134004-81ztl-mwb9hrzqhb0hc9",
