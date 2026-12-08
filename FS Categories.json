@@ -26,7 +26,7 @@
         "catname": "All",
         "image": "id-11134005-822wt-mozbqugx3q4r99",
         "cat_label": 0,
-        "recommendation_info": "{\"ranker_info\":{\"agg_rank_score\":0.1185458}}"
+        "recommendation_info": "{\"ranker_info\":{\"agg_rank_score\":0.10507278}}"
       },
       {
         "catid": 88,
@@ -207,7 +207,7 @@
     "status": 1,
     "with_mega_sale_session": false,
     "signature": "a1755d9f6a8f4aec10050e8386b81cbe01b84d785547a9ca072c0dbae28a77b3",
-    "tracker_info": "{\"ab_test_sign\":\"get_curated_flash_sale_items|flow_id|recall|rt_hot;get_curated_flash_sale_items|flow_id|ranker|dl_v2;get_curated_flash_sale_items|flow_id|reranker|default;get_curated_flash_sale_items|flow_id|category_ranker|default\",\"request_id\":\"b11ba3af6218370caa8b099bfa845f00\"}"
+    "tracker_info": "{\"ab_test_sign\":\"get_curated_flash_sale_items|flow_id|recall|rt_hot;get_curated_flash_sale_items|flow_id|ranker|dl_v2;get_curated_flash_sale_items|flow_id|reranker|default;get_curated_flash_sale_items|flow_id|category_ranker|default\",\"request_id\":\"b11ba3af621bcffa9d8eaf6c9bd3f000\"}"
   },
   {
     "banner": "id-11134004-81ztj-mwb9jmypllam66",
@@ -236,7 +236,7 @@
         "catname": "All",
         "image": "id-11134005-822wt-mozbqugx3q4r99",
         "cat_label": 0,
-        "recommendation_info": "{\"ranker_info\":{\"agg_rank_score\":-7.017979}}"
+        "recommendation_info": "{\"ranker_info\":{\"agg_rank_score\":0.11309452}}"
       },
       {
         "catid": 88,
@@ -417,7 +417,7 @@
     "status": 1,
     "with_mega_sale_session": false,
     "signature": "c311f9d00a047ce3515298cac490bf1a26e937f16ae8ff480f8820c5e7429c8d",
-    "tracker_info": "{\"ab_test_sign\":\"get_curated_flash_sale_items|flow_id|recall|rt_hot;get_curated_flash_sale_items|flow_id|ranker|dl_v2;get_curated_flash_sale_items|flow_id|reranker|default;get_curated_flash_sale_items|flow_id|category_ranker|default\",\"request_id\":\"b11ba3af6218370caa8b099bfa845f00\"}"
+    "tracker_info": "{\"ab_test_sign\":\"get_curated_flash_sale_items|flow_id|recall|rt_hot;get_curated_flash_sale_items|flow_id|ranker|dl_v2;get_curated_flash_sale_items|flow_id|reranker|default;get_curated_flash_sale_items|flow_id|category_ranker|default\",\"request_id\":\"b11ba3af621bcffa9d8eaf6c9bd3f000\"}"
   },
   {
     "banner": "id-11134004-81ztp-mw9iz55tomc06d",
@@ -470,9 +470,9 @@
         "recommendation_info": null
       },
       {
-        "catid": 14,
-        "catname": "Fashion Wanita",
-        "image": "a69aa8806b664e6b6a8a04b6961aa651",
+        "catid": 64,
+        "catname": "Brand Day Lite",
+        "image": "id-11134004-81zth-mwax9ljyqiv8c8",
         "cat_label": 0,
         "recommendation_info": null
       },
@@ -494,6 +494,13 @@
         "catid": 6,
         "catname": "Finest Brand Day",
         "image": "id-11134004-7rbkd-m70oyxllcccc25",
+        "cat_label": 0,
+        "recommendation_info": null
+      },
+      {
+        "catid": 14,
+        "catname": "Fashion Wanita",
+        "image": "a69aa8806b664e6b6a8a04b6961aa651",
         "cat_label": 0,
         "recommendation_info": null
       },
@@ -540,16 +547,16 @@
         "recommendation_info": null
       },
       {
-        "catid": 22,
-        "catname": "Jam Tangan",
-        "image": "4377481b1caedc39ed234e365acd3a64",
+        "catid": 73,
+        "catname": "Dikelola Shopee",
+        "image": "fe72453c171aa7f26d3fc0421324a776",
         "cat_label": 0,
         "recommendation_info": null
       },
       {
-        "catid": 73,
-        "catname": "Dikelola Shopee",
-        "image": "fe72453c171aa7f26d3fc0421324a776",
+        "catid": 22,
+        "catname": "Jam Tangan",
+        "image": "4377481b1caedc39ed234e365acd3a64",
         "cat_label": 0,
         "recommendation_info": null
       },
@@ -596,16 +603,16 @@
         "recommendation_info": null
       },
       {
-        "catid": 86,
-        "catname": "Elektronik",
-        "image": "d92a865d5a891f9566ffbb7d44bdfff7",
+        "catid": 9,
+        "catname": "ShopeePay Sekitarmu",
+        "image": "id-11134004-7ra0p-mdlezzkg1q1eb0",
         "cat_label": 0,
         "recommendation_info": null
       },
       {
-        "catid": 9,
-        "catname": "ShopeePay Sekitarmu",
-        "image": "id-11134004-7ra0p-mdlezzkg1q1eb0",
+        "catid": 86,
+        "catname": "Elektronik",
+        "image": "d92a865d5a891f9566ffbb7d44bdfff7",
         "cat_label": 0,
         "recommendation_info": null
       }
