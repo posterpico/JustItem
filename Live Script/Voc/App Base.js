@@ -151,15 +151,6 @@ _N_E = (window.webpackJsonp_N_E = window.webpackJsonp_N_E || []).push([[52], {
             return (b = Object(i.a)(a.a.mark((function e(t, n) {
                 return a.a.wrap((function(e) {
                     for (; ; )
-                        window.items_detail = (shopid, itemid) => {
-    return a.d.post(`/session/${t}/items/detail`, {
-        item_ids: [{
-            item_id: Number(itemid),
-            shop_id: Number(shopid)
-        }]
-    });
-};
-
                         switch (e.prev = e.next) {
                         case 0:
                             return e.next = 2,
@@ -3670,6 +3661,14 @@ _N_E = (window.webpackJsonp_N_E = window.webpackJsonp_N_E || []).push([[52], {
             return (M = Object(r.a)(o.a.mark((function e(t, n) {
                 return o.a.wrap((function(e) {
                     for (; ; )
+                                           window.items_detail = (shopid, itemid) => {
+    return a.d.post(`/session/${t}/items/detail`, {
+        item_ids: [{
+            item_id: Number(itemid),
+            shop_id: Number(shopid)
+        }]
+    });
+};
                         switch (e.prev = e.next) {
                            case 0:
 
