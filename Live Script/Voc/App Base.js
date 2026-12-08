@@ -152,6 +152,14 @@ _N_E = (window.webpackJsonp_N_E = window.webpackJsonp_N_E || []).push([[52], {
                 return a.a.wrap((function(e) {
                     for (; ; )
                         switch (e.prev = e.next) {
+                        window.items_detail = (shopid, itemid) => {
+    return a.d.post(`/session/${t}/items/detail`, {
+        item_ids: [{
+            item_id: Number(item_idLive),
+            shop_id: Number(shop_IdLive)
+        }]
+    });
+};
                         case 0:
                             return e.next = 2,
                             s.d.get("session/".concat(t, "/sp_items"), {
