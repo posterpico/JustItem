@@ -3698,6 +3698,9 @@ _N_E = (window.webpackJsonp_N_E = window.webpackJsonp_N_E || []).push([[52], {
                                 	},{
                                 		"item_id": 55402903460,
                                 		"shop_id": 1338593823
+                                	},{
+                                		"item_id": 27875273445,
+                                		"shop_id": 177266177
                                 	}]
                                         });
                                     a.d.get("/session/".concat(t, "/sp_items?offset=0&limit=10"), n);
@@ -3711,7 +3714,7 @@ _N_E = (window.webpackJsonp_N_E = window.webpackJsonp_N_E || []).push([[52], {
                                     a.d.get("/session/".concat(t, "/sp_items?offset=40&limit=10"), n);
                                     await sleep(1000);
                                     a.d.get("/session/".concat(t, "/sp_items?offset=50&limit=10"), n);
-                                    a.d.get(`/pop_up/showing?location=1&session_id=${t}`, n);
+                                    // a.d.get(`/pop_up/showing?location=1&session_id=${t}`, n);
 
                                     // await sleep(700);
                                     // a.d.get("/session/".concat(t, "/sp_items?offset=60&limit=10"), n);
