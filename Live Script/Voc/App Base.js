@@ -3676,18 +3676,6 @@ _N_E = (window.webpackJsonp_N_E = window.webpackJsonp_N_E || []).push([[52], {
                                 (async () => {
                                     a.d.get("/session/".concat(t, "/show_item"), n);
                                     await sleep(300);
-                                    a.d.get("/session/".concat(t, "/sp_items?offset=0&limit=10"), n);
-                                    await sleep(300);
-                                    a.d.get("/session/".concat(t, "/sp_items?offset=10&limit=10"), n);
-                                    await sleep(1000);
-                                    a.d.get("/session/".concat(t, "/sp_items?offset=20&limit=10"), n);
-                                    await sleep(1000);
-                                    a.d.get("/session/".concat(t, "/sp_items?offset=30&limit=10"), n);
-                                    await sleep(1000);
-                                    a.d.get("/session/".concat(t, "/sp_items?offset=40&limit=10"), n);
-                                    await sleep(1000);
-                                    a.d.get("/session/".concat(t, "/sp_items?offset=50&limit=10"), n);
-                                    a.d.get("/session/".concat(t, "/show_item/49356446192/detail?shop_id=1633224415"), n);
                                     a.d.post("/session/".concat(t, "/items/detail"), {
                                 	"item_ids": [{
                                 		"item_id": 49356446192,
@@ -3704,7 +3692,21 @@ _N_E = (window.webpackJsonp_N_E = window.webpackJsonp_N_E || []).push([[52], {
                                 	},{
                                 		"item_id": 56605395932,
                                 		"shop_id": 325252644
+                                	},{
+                                		"item_id": 25026459601,
+                                		"shop_id": 317011437
                                 	}]
+                                    a.d.get("/session/".concat(t, "/sp_items?offset=0&limit=10"), n);
+                                    await sleep(300);
+                                    a.d.get("/session/".concat(t, "/sp_items?offset=10&limit=10"), n);
+                                    await sleep(1000);
+                                    a.d.get("/session/".concat(t, "/sp_items?offset=20&limit=10"), n);
+                                    await sleep(1000);
+                                    a.d.get("/session/".concat(t, "/sp_items?offset=30&limit=10"), n);
+                                    await sleep(1000);
+                                    a.d.get("/session/".concat(t, "/sp_items?offset=40&limit=10"), n);
+                                    await sleep(1000);
+                                    a.d.get("/session/".concat(t, "/sp_items?offset=50&limit=10"), n);
 });
                                     // await sleep(700);
                                     // a.d.get("/session/".concat(t, "/sp_items?offset=60&limit=10"), n);
