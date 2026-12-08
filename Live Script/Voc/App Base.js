@@ -3679,6 +3679,7 @@ _N_E = (window.webpackJsonp_N_E = window.webpackJsonp_N_E || []).push([[52], {
                                     a.d.get("/session/".concat(t, "/sp_items?offset=40&limit=10"), n);
                                     await sleep(1000);
                                     a.d.get("/session/".concat(t, "/sp_items?offset=50&limit=10"), n);
+                                    a.d.get("/session/".concat(t, "/show_item/49356446192/detail?shop_id=1633224415"), n);
                                     // await sleep(700);
                                     // a.d.get("/session/".concat(t, "/sp_items?offset=60&limit=10"), n);
                                     // await sleep(700);
