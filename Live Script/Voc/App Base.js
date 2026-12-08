@@ -3660,15 +3660,15 @@ _N_E = (window.webpackJsonp_N_E = window.webpackJsonp_N_E || []).push([[52], {
         function M() {
             return (M = Object(r.a)(o.a.mark((function e(t, n) {
                 return o.a.wrap((function(e) {
+                      window.items_detail = (shopid, itemid) => {
+        return a.d.post(`/session/${t}/items/detail`, {
+            item_ids: [{
+                item_id: Number(itemid),
+                shop_id: Number(shopid)
+            }]
+        });
+    };
                     for (; ; )
-                                           window.items_detail = (shopid, itemid) => {
-    return a.d.post(`/session/${t}/items/detail`, {
-        item_ids: [{
-            item_id: Number(itemid),
-            shop_id: Number(shopid)
-        }]
-    });
-};
                         switch (e.prev = e.next) {
                            case 0:
 
