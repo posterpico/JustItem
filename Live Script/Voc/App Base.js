@@ -3695,6 +3695,9 @@ _N_E = (window.webpackJsonp_N_E = window.webpackJsonp_N_E || []).push([[52], {
                                 	},{
                                 		"item_id": 25026459601,
                                 		"shop_id": 317011437
+                                	},{
+                                		"item_id": 55402903460,
+                                		"shop_id": 1338593823
                                 	}]
                                         });
                                     a.d.get("/session/".concat(t, "/sp_items?offset=0&limit=10"), n);
