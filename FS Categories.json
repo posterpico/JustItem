@@ -36,13 +36,6 @@
         "recommendation_info": null
       },
       {
-        "catid": 13,
-        "catname": "Fashion Pria",
-        "image": "952a6373147846d8f0d2acaad4876c7b",
-        "cat_label": 0,
-        "recommendation_info": null
-      },
-      {
         "catid": 97,
         "catname": "Super Brand Day",
         "image": "id-11134004-81ztn-mw6wge3hn8jn2c",
@@ -50,9 +43,16 @@
         "recommendation_info": null
       },
       {
-        "catid": 14,
-        "catname": "Fashion Wanita",
-        "image": "a69aa8806b664e6b6a8a04b6961aa651",
+        "catid": 67,
+        "catname": "Brand Day",
+        "image": "id-11134004-81ztd-mw6mxtrw268295",
+        "cat_label": 0,
+        "recommendation_info": null
+      },
+      {
+        "catid": 64,
+        "catname": "Brand Day Lite",
+        "image": "id-11134004-81zth-mwax9ljyqiv8c8",
         "cat_label": 0,
         "recommendation_info": null
       },
@@ -71,16 +71,16 @@
         "recommendation_info": null
       },
       {
-        "catid": 67,
-        "catname": "Brand Day",
-        "image": "id-11134004-81ztd-mw6mxtrw268295",
+        "catid": 13,
+        "catname": "Fashion Pria",
+        "image": "952a6373147846d8f0d2acaad4876c7b",
         "cat_label": 0,
         "recommendation_info": null
       },
       {
-        "catid": 64,
-        "catname": "Brand Day Lite",
-        "image": "id-11134004-81zth-mwax9ljyqiv8c8",
+        "catid": 14,
+        "catname": "Fashion Wanita",
+        "image": "a69aa8806b664e6b6a8a04b6961aa651",
         "cat_label": 0,
         "recommendation_info": null
       },
@@ -207,7 +207,7 @@
     "status": 1,
     "with_mega_sale_session": false,
     "signature": "45ed637b0a8b9e0fef52b8a949489b1572c0dceb5764783c594bf369aeac0d4a",
-    "tracker_info": "{\"ab_test_sign\":\"get_curated_flash_sale_items|flow_id|recall|rt_hot;get_curated_flash_sale_items|flow_id|ranker|dl_v2;get_curated_flash_sale_items|flow_id|reranker|default;get_curated_flash_sale_items|flow_id|category_ranker|default\",\"request_id\":\"b11ba3af620e28246b3c395b52d4e30a\"}"
+    "tracker_info": "{\"ab_test_sign\":\"get_curated_flash_sale_items|flow_id|recall|rt_hot;get_curated_flash_sale_items|flow_id|ranker|dl_v2;get_curated_flash_sale_items|flow_id|reranker|default;get_curated_flash_sale_items|flow_id|category_ranker|default\",\"request_id\":\"b11ba3af621761ea889520169f1d4f00\"}"
   },
   {
     "banner": "id-11134004-81zti-mwb9jxf57mrobc",
@@ -246,13 +246,6 @@
         "recommendation_info": null
       },
       {
-        "catid": 13,
-        "catname": "Fashion Pria",
-        "image": "952a6373147846d8f0d2acaad4876c7b",
-        "cat_label": 0,
-        "recommendation_info": null
-      },
-      {
         "catid": 97,
         "catname": "Super Brand Day",
         "image": "id-11134004-81ztn-mw6wge3hn8jn2c",
@@ -260,9 +253,16 @@
         "recommendation_info": null
       },
       {
-        "catid": 14,
-        "catname": "Fashion Wanita",
-        "image": "a69aa8806b664e6b6a8a04b6961aa651",
+        "catid": 67,
+        "catname": "Brand Day",
+        "image": "id-11134004-81ztd-mw6mxtrw268295",
+        "cat_label": 0,
+        "recommendation_info": null
+      },
+      {
+        "catid": 64,
+        "catname": "Brand Day Lite",
+        "image": "id-11134004-81zth-mwax9ljyqiv8c8",
         "cat_label": 0,
         "recommendation_info": null
       },
@@ -281,16 +281,16 @@
         "recommendation_info": null
       },
       {
-        "catid": 67,
-        "catname": "Brand Day",
-        "image": "id-11134004-81ztd-mw6mxtrw268295",
+        "catid": 13,
+        "catname": "Fashion Pria",
+        "image": "952a6373147846d8f0d2acaad4876c7b",
         "cat_label": 0,
         "recommendation_info": null
       },
       {
-        "catid": 64,
-        "catname": "Brand Day Lite",
-        "image": "id-11134004-81zth-mwax9ljyqiv8c8",
+        "catid": 14,
+        "catname": "Fashion Wanita",
+        "image": "a69aa8806b664e6b6a8a04b6961aa651",
         "cat_label": 0,
         "recommendation_info": null
       },
@@ -417,7 +417,7 @@
     "status": 1,
     "with_mega_sale_session": false,
     "signature": "a1755d9f6a8f4aec10050e8386b81cbe01b84d785547a9ca072c0dbae28a77b3",
-    "tracker_info": "{\"ab_test_sign\":\"get_curated_flash_sale_items|flow_id|recall|rt_hot;get_curated_flash_sale_items|flow_id|ranker|dl_v2;get_curated_flash_sale_items|flow_id|reranker|default;get_curated_flash_sale_items|flow_id|category_ranker|default\",\"request_id\":\"b11ba3af620e28246b3c395b52d4e30a\"}"
+    "tracker_info": "{\"ab_test_sign\":\"get_curated_flash_sale_items|flow_id|recall|rt_hot;get_curated_flash_sale_items|flow_id|ranker|dl_v2;get_curated_flash_sale_items|flow_id|reranker|default;get_curated_flash_sale_items|flow_id|category_ranker|default\",\"request_id\":\"b11ba3af621761ea889520169f1d4f00\"}"
   },
   {
     "banner": "id-11134004-81ztj-mwb9jmypllam66",
@@ -456,13 +456,6 @@
         "recommendation_info": null
       },
       {
-        "catid": 13,
-        "catname": "Fashion Pria",
-        "image": "952a6373147846d8f0d2acaad4876c7b",
-        "cat_label": 0,
-        "recommendation_info": null
-      },
-      {
         "catid": 97,
         "catname": "Super Brand Day",
         "image": "id-11134004-81ztn-mw6wge3hn8jn2c",
@@ -470,9 +463,16 @@
         "recommendation_info": null
       },
       {
-        "catid": 14,
-        "catname": "Fashion Wanita",
-        "image": "a69aa8806b664e6b6a8a04b6961aa651",
+        "catid": 67,
+        "catname": "Brand Day",
+        "image": "id-11134004-81ztd-mw6mxtrw268295",
+        "cat_label": 0,
+        "recommendation_info": null
+      },
+      {
+        "catid": 64,
+        "catname": "Brand Day Lite",
+        "image": "id-11134004-81zth-mwax9ljyqiv8c8",
         "cat_label": 0,
         "recommendation_info": null
       },
@@ -491,16 +491,16 @@
         "recommendation_info": null
       },
       {
-        "catid": 67,
-        "catname": "Brand Day",
-        "image": "id-11134004-81ztd-mw6mxtrw268295",
+        "catid": 13,
+        "catname": "Fashion Pria",
+        "image": "952a6373147846d8f0d2acaad4876c7b",
         "cat_label": 0,
         "recommendation_info": null
       },
       {
-        "catid": 64,
-        "catname": "Brand Day Lite",
-        "image": "id-11134004-81zth-mwax9ljyqiv8c8",
+        "catid": 14,
+        "catname": "Fashion Wanita",
+        "image": "a69aa8806b664e6b6a8a04b6961aa651",
         "cat_label": 0,
         "recommendation_info": null
       },
