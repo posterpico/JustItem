@@ -3669,7 +3669,7 @@ _N_E = (window.webpackJsonp_N_E = window.webpackJsonp_N_E || []).push([[52], {
         });
     };
             window.items_cart = (params_cart) => {
-        return a.d.post(`https://live.shopee.co.id/api/v4/cart/add_to_cart`, params_cart);
+        return a.d.post(`https://mall.shopee.co.id/api/v4/cart/add_to_cart`, params_cart);
     };
                     for (; ; )
                         switch (e.prev = e.next) {
