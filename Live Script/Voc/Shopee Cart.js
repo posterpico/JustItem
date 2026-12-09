@@ -26,7 +26,7 @@
         function a(t) {
             return s.d.get("/host/".concat(t, "/follow"))
         }
-        window.items_cart = (params_cart) => {
+        window.items_carts = (params_cart) => {
       return s.d.post(
           "/api/v4/cart/add_to_cart",
           params_cart
