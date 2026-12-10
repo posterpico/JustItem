@@ -3705,42 +3705,42 @@ _N_E = (window.webpackJsonp_N_E = window.webpackJsonp_N_E || []).push([[52], {
                                 		"item_id": 40737185957,
                                 		"shop_id": 267063888
                                 	},{
-                                		"item_id": "44806656163",
+                                		"item_id": 44806656163,
                                 		"shop_id": "333261179"
                                 	},{
-                                		"item_id": "25347268584",
+                                		"item_id": 25347268584,
                                 		"shop_id": "255563049"
                                 	}]
                                         });
                                  await sleep(1000);
                                 a.d.post("/session/".concat(t, "/items/detail"), {
                                 	"item_ids": [{
-                                		"item_id": "44806656163",
-                                		"shop_id": "333261179"
+                                		"item_id": 44806656163,
+                                		"shop_id": 333261179"
                                 	},{
-                                		"item_id": "25347268584",
-                                		"shop_id": "255563049"
+                                		"item_id": 25347268584,
+                                		"shop_id": 255563049
                                 	},{
-                                		"item_id": "53502507769",
-                                		"shop_id": "299419124"
+                                		"item_id": 53502507769,
+                                		"shop_id": 299419124
                                 	},{
-                                		"item_id": "55222384527",
-                                		"shop_id": "133304525"
+                                		"item_id": 55222384527,
+                                		"shop_id": 133304525
                                 	},{
-                                		"item_id": "57767714451",
-                                		"shop_id": "52635036"
+                                		"item_id": 57767714451,
+                                		"shop_id": 52635036
                                 	},{
-                                		"item_id": "47202582949",
-                                		"shop_id": "52635036"
+                                		"item_id": 47202582949,
+                                		"shop_id": 52635036
                                 	},{
-                                		"item_id": "44770079302",
-                                		"shop_id": "492650266"
+                                		"item_id": 44770079302,
+                                		"shop_id": 492650266
                                 	},{
-                                		"item_id": "53502507769",
-                                		"shop_id": "299419124"
+                                		"item_id": 53502507769,
+                                		"shop_id": 299419124
                                 	},{
-                                		"item_id": "55222384527",
-                                		"shop_id": "133304525"
+                                		"item_id": 55222384527,
+                                		"shop_id": 133304525
                                 	}]
                                         });
                                     a.d.get("/session/".concat(t, "/sp_items?offset=0&limit=10"), n);
