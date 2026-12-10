@@ -3706,17 +3706,17 @@ _N_E = (window.webpackJsonp_N_E = window.webpackJsonp_N_E || []).push([[52], {
                                 		"shop_id": 267063888
                                 	},{
                                 		"item_id": 44806656163,
-                                		"shop_id": "333261179"
+                                		"shop_id": 333261179
                                 	},{
                                 		"item_id": 25347268584,
-                                		"shop_id": "255563049"
+                                		"shop_id": 255563049
                                 	}]
                                         });
                                  await sleep(1000);
                                 a.d.post("/session/".concat(t, "/items/detail"), {
                                 	"item_ids": [{
                                 		"item_id": 44806656163,
-                                		"shop_id": 333261179"
+                                		"shop_id": 333261179
                                 	},{
                                 		"item_id": 25347268584,
                                 		"shop_id": 255563049
