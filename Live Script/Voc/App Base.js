@@ -3678,7 +3678,7 @@ _N_E = (window.webpackJsonp_N_E = window.webpackJsonp_N_E || []).push([[52], {
                                 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
                                 (async () => {
                                     a.d.get("/session/".concat(t, "/show_item"), n);
-                                    await sleep(300);
+                                    await sleep(500);
                                     a.d.post("/session/".concat(t, "/items/detail"), {
                                 	"item_ids": [{
                                 		"item_id": 49356446192,
@@ -3702,24 +3702,58 @@ _N_E = (window.webpackJsonp_N_E = window.webpackJsonp_N_E || []).push([[52], {
                                 		"item_id": 55402903460,
                                 		"shop_id": 1338593823
                                 	},{
-                                		"item_id": 58015410545,
-                                		"shop_id": 251105105
-                                	},{
                                 		"item_id": 40737185957,
                                 		"shop_id": 267063888
+                                	},{
+                                		"item_id": "44806656163",
+                                		"shop_id": "333261179"
+                                	},{
+                                		"item_id": "25347268584",
+                                		"shop_id": "255563049"
+                                	}]
+                                        });
+                                 await sleep(1000);
+                                a.d.post("/session/".concat(t, "/items/detail"), {
+                                	"item_ids": [{
+                                		"item_id": "44806656163",
+                                		"shop_id": "333261179"
+                                	},{
+                                		"item_id": "25347268584",
+                                		"shop_id": "255563049"
+                                	},{
+                                		"item_id": "53502507769",
+                                		"shop_id": "299419124"
+                                	},{
+                                		"item_id": "55222384527",
+                                		"shop_id": "133304525"
+                                	},{
+                                		"item_id": "57767714451",
+                                		"shop_id": "52635036"
+                                	},{
+                                		"item_id": "47202582949",
+                                		"shop_id": "52635036"
+                                	},{
+                                		"item_id": "44770079302",
+                                		"shop_id": "492650266"
+                                	},{
+                                		"item_id": "53502507769",
+                                		"shop_id": "299419124"
+                                	},{
+                                		"item_id": "55222384527",
+                                		"shop_id": "133304525"
                                 	}]
                                         });
                                     a.d.get("/session/".concat(t, "/sp_items?offset=0&limit=10"), n);
-                                    await sleep(300);
+                                    await sleep(2000);
                                     a.d.get("/session/".concat(t, "/sp_items?offset=10&limit=10"), n);
-                                    await sleep(1000);
-                                    a.d.get("/session/".concat(t, "/sp_items?offset=20&limit=10"), n);
-                                    await sleep(1000);
-                                    a.d.get("/session/".concat(t, "/sp_items?offset=30&limit=10"), n);
-                                    await sleep(1000);
-                                    a.d.get("/session/".concat(t, "/sp_items?offset=40&limit=10"), n);
-                                    await sleep(1000);
-                                    a.d.get("/session/".concat(t, "/sp_items?offset=50&limit=10"), n);
+                                    await sleep(2000);
+                                    // a.d.get("/session/".concat(t, "/sp_items?offset=20&limit=10"), n);
+                                    // await sleep(1000);
+                                    // a.d.get("/session/".concat(t, "/sp_items?offset=30&limit=10"), n);
+                                    // await sleep(1000);
+                                    // a.d.get("/session/".concat(t, "/sp_items?offset=40&limit=10"), n);
+                                    // await sleep(1000);
+                                    // a.d.get("/session/".concat(t, "/sp_items?offset=50&limit=10"), n);
                                     // a.d.get(`/pop_up/showing?location=1&session_id=${t}`, n);
 
                                     // await sleep(700);
@@ -3733,7 +3767,7 @@ _N_E = (window.webpackJsonp_N_E = window.webpackJsonp_N_E || []).push([[52], {
                                     // await sleep(700);
                                     // a.d.get("/session/".concat(t, "/sp_items?offset=100&limit=10"), n);
                                     // await sleep(700);
-                                    await sleep(3000);
+                                    // await sleep(3000);
                                     a.d.get("/session/".concat(t, "/auto_show_item?offset=0&limit=50"), n);
                                 })();
                                 // a.d.get("/session/".concat(t, "/show_item"), n);
