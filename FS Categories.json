@@ -26,7 +26,7 @@
         "catname": "All",
         "image": "id-11134005-822wt-mozbqugx3q4r99",
         "cat_label": 0,
-        "recommendation_info": "{\"ranker_info\":{\"agg_rank_score\":-3.4019377}}"
+        "recommendation_info": "{\"ranker_info\":{\"agg_rank_score\":-3.4192834}}"
       },
       {
         "catid": 88,
@@ -186,7 +186,7 @@
     "status": 1,
     "with_mega_sale_session": false,
     "signature": "02d319968939b3eb4cfafc846189d6ad119a8ffd70518f136a9bf5bdb9b9d195",
-    "tracker_info": "{\"ab_test_sign\":\"get_curated_flash_sale_items|flow_id|recall|rt_hot;get_curated_flash_sale_items|flow_id|ranker|dl_v2;get_curated_flash_sale_items|flow_id|reranker|default;get_curated_flash_sale_items|flow_id|category_ranker|default\",\"request_id\":\"b11ba3af625541680c07008f23006900\"}"
+    "tracker_info": "{\"ab_test_sign\":\"get_curated_flash_sale_items|flow_id|recall|rt_hot;get_curated_flash_sale_items|flow_id|ranker|dl_v2;get_curated_flash_sale_items|flow_id|reranker|default;get_curated_flash_sale_items|flow_id|category_ranker|default\",\"request_id\":\"b11ba3af6259b36108a075f7dae77d00\"}"
   },
   {
     "banner": "id-11134004-81ztq-mwh0r33tz0uhe2",
@@ -375,7 +375,7 @@
     "status": 1,
     "with_mega_sale_session": false,
     "signature": "8a6e1562f4ee3cefd34518c275ceabf78c75fd5abe5b62e1bb0ed936352ac62d",
-    "tracker_info": "{\"ab_test_sign\":\"get_curated_flash_sale_items|flow_id|recall|rt_hot;get_curated_flash_sale_items|flow_id|ranker|dl_v2;get_curated_flash_sale_items|flow_id|reranker|default;get_curated_flash_sale_items|flow_id|category_ranker|default\",\"request_id\":\"b11ba3af625541680c07008f23006900\"}"
+    "tracker_info": "{\"ab_test_sign\":\"get_curated_flash_sale_items|flow_id|recall|rt_hot;get_curated_flash_sale_items|flow_id|ranker|dl_v2;get_curated_flash_sale_items|flow_id|reranker|default;get_curated_flash_sale_items|flow_id|category_ranker|default\",\"request_id\":\"b11ba3af6259b36108a075f7dae77d00\"}"
   },
   {
     "banner": "id-11134004-81zth-mwjkvwlco9vm87",
@@ -397,13 +397,6 @@
         "catid": 0,
         "catname": "All",
         "image": "id-11134005-822wt-mozbqugx3q4r99",
-        "cat_label": 0,
-        "recommendation_info": null
-      },
-      {
-        "catid": 21,
-        "catname": "Aksesoris",
-        "image": "28ad1a2b6a71a257b45c4e445682a75e",
         "cat_label": 0,
         "recommendation_info": null
       },
