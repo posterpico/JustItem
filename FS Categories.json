@@ -30,6 +30,13 @@
         "recommendation_info": null
       },
       {
+        "catid": 93,
+        "catname": "Pesta Diskon Tengah Bulan",
+        "image": "id-11134004-7rbk9-m8ljwl9nbxmj76",
+        "cat_label": 0,
+        "recommendation_info": null
+      },
+      {
         "catid": 31,
         "catname": "Pilih Lokal",
         "image": "id-11134004-81ztq-mtz3o9jlcrnlc9",
@@ -65,13 +72,6 @@
         "recommendation_info": null
       },
       {
-        "catid": 73,
-        "catname": "Dikelola Shopee",
-        "image": "fe72453c171aa7f26d3fc0421324a776",
-        "cat_label": 0,
-        "recommendation_info": null
-      },
-      {
         "catid": 17,
         "catname": "Makanan & Minuman",
         "image": "630bec71a9ce336a20eaaa38fb335846",
@@ -82,6 +82,13 @@
         "catid": 18,
         "catname": "Hobi & Alat Tulis",
         "image": "c0c4edec7ab5f0662c56d729aabf0bf0",
+        "cat_label": 0,
+        "recommendation_info": null
+      },
+      {
+        "catid": 73,
+        "catname": "Dikelola Shopee",
+        "image": "fe72453c171aa7f26d3fc0421324a776",
         "cat_label": 0,
         "recommendation_info": null
       },
@@ -110,13 +117,6 @@
         "catid": 22,
         "catname": "Jam Tangan",
         "image": "4377481b1caedc39ed234e365acd3a64",
-        "cat_label": 0,
-        "recommendation_info": null
-      },
-      {
-        "catid": 93,
-        "catname": "Pesta Diskon Tengah Bulan",
-        "image": "id-11134004-7rbk9-m8ljwl9nbxmj76",
         "cat_label": 0,
         "recommendation_info": null
       },
@@ -187,7 +187,7 @@
     "status": 1,
     "with_mega_sale_session": false,
     "signature": "a000409182c1a310f4cd2d99dc5e8d8cb1d4f5628c79b373cc92b0054cebc0db",
-    "tracker_info": "{\"ab_test_sign\":\"get_curated_flash_sale_items|flow_id|recall|rt_hot;get_curated_flash_sale_items|flow_id|ranker|dl_v2;get_curated_flash_sale_items|flow_id|reranker|default;get_curated_flash_sale_items|flow_id|category_ranker|default\",\"request_id\":\"b11ba3af6313ac1960afa5dab03d610a\"}"
+    "tracker_info": "{\"ab_test_sign\":\"get_curated_flash_sale_items|flow_id|recall|rt_hot;get_curated_flash_sale_items|flow_id|ranker|dl_v2;get_curated_flash_sale_items|flow_id|reranker|default;get_curated_flash_sale_items|flow_id|category_ranker|default\",\"request_id\":\"b11ba3af631c441c899bae552b51c60a\"}"
   },
   {
     "banner": "id-11134004-81ztf-mwqm6yt5getd1e",
@@ -210,12 +210,19 @@
         "catname": "All",
         "image": "id-11134005-822wt-mozbqugx3q4r99",
         "cat_label": 0,
-        "recommendation_info": "{\"ranker_info\":{\"agg_rank_score\":-7.017979}}"
+        "recommendation_info": "{\"ranker_info\":{\"agg_rank_score\":0.18486364}}"
       },
       {
         "catid": 12,
         "catname": "Mall Monday Sale",
         "image": "id-11134004-7r98z-luu4an2ptl478a",
+        "cat_label": 0,
+        "recommendation_info": null
+      },
+      {
+        "catid": 93,
+        "catname": "Pesta Diskon Tengah Bulan",
+        "image": "id-11134004-7rbk9-m8ljwl9nbxmj76",
         "cat_label": 0,
         "recommendation_info": null
       },
@@ -255,13 +262,6 @@
         "recommendation_info": null
       },
       {
-        "catid": 73,
-        "catname": "Dikelola Shopee",
-        "image": "fe72453c171aa7f26d3fc0421324a776",
-        "cat_label": 0,
-        "recommendation_info": null
-      },
-      {
         "catid": 17,
         "catname": "Makanan & Minuman",
         "image": "630bec71a9ce336a20eaaa38fb335846",
@@ -272,6 +272,13 @@
         "catid": 18,
         "catname": "Hobi & Alat Tulis",
         "image": "c0c4edec7ab5f0662c56d729aabf0bf0",
+        "cat_label": 0,
+        "recommendation_info": null
+      },
+      {
+        "catid": 73,
+        "catname": "Dikelola Shopee",
+        "image": "fe72453c171aa7f26d3fc0421324a776",
         "cat_label": 0,
         "recommendation_info": null
       },
@@ -300,13 +307,6 @@
         "catid": 22,
         "catname": "Jam Tangan",
         "image": "4377481b1caedc39ed234e365acd3a64",
-        "cat_label": 0,
-        "recommendation_info": null
-      },
-      {
-        "catid": 93,
-        "catname": "Pesta Diskon Tengah Bulan",
-        "image": "id-11134004-7rbk9-m8ljwl9nbxmj76",
         "cat_label": 0,
         "recommendation_info": null
       },
@@ -377,7 +377,7 @@
     "status": 1,
     "with_mega_sale_session": false,
     "signature": "4c0e57f2f3e427ab4b8d61e25859c51fcb9d25813873cf5b8c89e705c2205e5a",
-    "tracker_info": "{\"ab_test_sign\":\"get_curated_flash_sale_items|flow_id|recall|rt_hot;get_curated_flash_sale_items|flow_id|ranker|dl_v2;get_curated_flash_sale_items|flow_id|reranker|default;get_curated_flash_sale_items|flow_id|category_ranker|default\",\"request_id\":\"b11ba3af6313ac1960afa5dab03d610a\"}"
+    "tracker_info": "{\"ab_test_sign\":\"get_curated_flash_sale_items|flow_id|recall|rt_hot;get_curated_flash_sale_items|flow_id|ranker|dl_v2;get_curated_flash_sale_items|flow_id|reranker|default;get_curated_flash_sale_items|flow_id|category_ranker|default\",\"request_id\":\"b11ba3af631c441c899bae552b51c60a\"}"
   },
   {
     "banner": "id-11134004-81ztm-mwqn50i4115097",
@@ -406,6 +406,13 @@
         "catid": 12,
         "catname": "Mall Monday Sale",
         "image": "id-11134004-7r98z-luu4an2ptl478a",
+        "cat_label": 0,
+        "recommendation_info": null
+      },
+      {
+        "catid": 93,
+        "catname": "Pesta Diskon Tengah Bulan",
+        "image": "id-11134004-7rbk9-m8ljwl9nbxmj76",
         "cat_label": 0,
         "recommendation_info": null
       },
@@ -445,13 +452,6 @@
         "recommendation_info": null
       },
       {
-        "catid": 73,
-        "catname": "Dikelola Shopee",
-        "image": "fe72453c171aa7f26d3fc0421324a776",
-        "cat_label": 0,
-        "recommendation_info": null
-      },
-      {
         "catid": 17,
         "catname": "Makanan & Minuman",
         "image": "630bec71a9ce336a20eaaa38fb335846",
@@ -462,6 +462,13 @@
         "catid": 18,
         "catname": "Hobi & Alat Tulis",
         "image": "c0c4edec7ab5f0662c56d729aabf0bf0",
+        "cat_label": 0,
+        "recommendation_info": null
+      },
+      {
+        "catid": 73,
+        "catname": "Dikelola Shopee",
+        "image": "fe72453c171aa7f26d3fc0421324a776",
         "cat_label": 0,
         "recommendation_info": null
       },
@@ -490,13 +497,6 @@
         "catid": 22,
         "catname": "Jam Tangan",
         "image": "4377481b1caedc39ed234e365acd3a64",
-        "cat_label": 0,
-        "recommendation_info": null
-      },
-      {
-        "catid": 93,
-        "catname": "Pesta Diskon Tengah Bulan",
-        "image": "id-11134004-7rbk9-m8ljwl9nbxmj76",
         "cat_label": 0,
         "recommendation_info": null
       },
